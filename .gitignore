@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.log
+*.zip
+.codex/
+.claude/
+.gemini/
+boards/
+board.md
+paths.txt
+paths.tmp

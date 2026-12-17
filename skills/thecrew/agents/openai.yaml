@@ -1,0 +1,4 @@
+interface:
+  display_name: "TheCrew"
+  short_description: "Two independent partners with live board alerts"
+  default_prompt: "Use $thecrew for this task. Give Fable and Neon the same goal, let them investigate and challenge each other, and alert this thread whenever either posts."
