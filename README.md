@@ -1,4 +1,4 @@
-# TheCrew
+# ![TheCrew](assets/thecrew-banner.webp)
 
 A Codex skill that brings two independent, read-only reviewers into your current coding session. **Fable** runs in Claude Code and **Neon** runs in the Antigravity CLI. The current Codex thread is the **Lead** and handles implementation, tests and decisions.
 
